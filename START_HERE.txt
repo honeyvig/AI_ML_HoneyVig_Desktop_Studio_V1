@@ -1,0 +1,12 @@
+AI-ML-HONEYVIG DESKTOP STUDIO V1
+
+1. Extract the ZIP to a writable folder, e.g. C:\AI_ML_HoneyVig_Desktop_Studio_V1
+2. Install Python 3.10+ with Tcl/Tk.
+3. Double-click INSTALL.bat once.
+4. Double-click run.bat.
+5. Click Fetch all posts to retrieve public posts from https://ai-ml-honeyvig.blogspot.com/
+6. Select a post and click Load selected post, or paste a post URL and click Load URL.
+7. Use Speak now / Save audio WAV, or generate a randomized MP4 with or without a selected PNG/JPG.
+8. Open Comment Studio to write context and generate a post-specific comment draft.
+
+The app never publishes comments automatically. Review generated comments before posting.
